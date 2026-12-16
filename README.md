@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:0284C7&height=200&section=header&text=Ammar%20Fasya&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=0xbonson%20%C2%B7%20Computer%20Engineering%20Undergraduate&descSize=17&descAlignY=58&descColor=BAE6FD&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:0284C7&height=200&section=header&text=0xbonson&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Engineering%20%C2%B7%20Networks%20%26%20HPC%20%C2%B7%20AI%20Agents&descSize=17&descAlignY=58&descColor=BAE6FD&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Computer+Engineering+%40+Universitas+Syiah+Kuala;Exploring+Networks+%26+HPC;Building+AI+Agents+%26+Dev+Tools;Experimenting+with+Signal+%26+Telemetry+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=0xbonson+%C2%B7+Computer+Engineering;Exploring+Networks+%26+HPC;Building+AI+Agents+%26+Dev+Tools;Experimenting+with+Signal+%26+Telemetry+Systems" alt="Typing SVG" />
 
 <br/>
 
@@ -21,9 +21,9 @@
 ### `whoami`
 
 ```python
-student = {
-    "name": "Ammar Fasya (0xbonson)",
-    "major": "Computer Engineering — Universitas Syiah Kuala",
+profile = {
+    "handle": "0xbonson",
+    "field": "Computer Engineering",
     "interests": ["Networks & HPC", "AI Agents", "Dev Tools", "Signal Systems"],
     "currently_learning": "Building reliable backends, CLI tools, and telemetry pipelines",
 }
@@ -44,9 +44,9 @@ Computer Engineering student interested in **networks, HPC, AI agents, developer
 
 ---
 
-### Thesis Work
+### Research Work
 
-- **RPC Latency Forecasting (Skripsi):** Collected blockchain RPC endpoint latency logs and compared forecasting models with lag features (Random Forest $R^2 = 0.845$, XGBoost $0.843$, LSTM $0.818$, Linear Regression $0.769$).
+- **RPC Latency Forecasting:** Collected blockchain RPC endpoint latency logs and compared forecasting models with lag features (Random Forest $R^2 = 0.845$, XGBoost $0.843$, LSTM $0.818$, Linear Regression $0.769$).
 
 ---
 
