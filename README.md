@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=0xbonson+%C2%B7+Computer+Engineering;Exploring+Networks+%26+HPC;Building+AI+Agents+%26+Dev+Tools;Experimenting+with+Signal+%26+Telemetry+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=bonson+%C2%B7+Computer+Engineering;Exploring+Networks+%26+HPC;Building+AI+Agents+%26+Dev+Tools;Experimenting+with+Signal+%26+Telemetry+Systems" alt="Typing SVG" />
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 ```python
 profile = {
-    "handle": "0xbonson",
+    "alias": "bonson",
     "field": "Computer Engineering",
     "interests": ["Networks & HPC", "AI Agents", "Dev Tools", "Signal Systems"],
     "currently_learning": "Building reliable backends, CLI tools, and telemetry pipelines",
