@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg?v=2" width="100%"/>
+<img src="./header-bonson.svg" width="100%"/>
 
 <br/>
 
