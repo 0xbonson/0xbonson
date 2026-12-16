@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/0xbonson?tab=repositories"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/></a>
-  <a href="https://x.com/0xbonson"><img src="https://img.shields.io/badge/@0xbonson-0F172A?style=for-the-badge&logo=x&logoColor=38BDF8"/></a>
+  <a href="https://x.com/0xbonson"><img src="https://img.shields.io/badge/bonson-0F172A?style=for-the-badge&logo=x&logoColor=38BDF8"/></a>
   <img src="https://komarev.com/ghpvc/?username=0xbonson&style=for-the-badge&color=0284C7&labelColor=0F172A&label=VIEWS" alt="Profile views" />
 </p>
 
