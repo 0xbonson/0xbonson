@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:0284C7&height=200&section=header&text=0xbonson&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Engineering%20%C2%B7%20Networks%20%26%20HPC%20%C2%B7%20AI%20Agents&descSize=17&descAlignY=58&descColor=BAE6FD&animation=fadeIn" width="100%"/>
+<img src="./header.svg" width="100%"/>
 
 <br/>
 
@@ -61,4 +61,4 @@ Computer Engineering student interested in **networks, HPC, AI agents, developer
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:0284C7&height=80&section=footer" width="100%"/>
+<img src="./footer.svg" width="100%"/>
